@@ -1,0 +1,594 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Travel & Tour | Discover the World</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #001e40 0%, #003366 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .shadow-soft {
+            box-shadow: 0 4px 20px 0 rgba(0, 51, 102, 0.05);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.1) 50%, rgba(248,249,250,1) 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#f8f9fa",
+                      "on-primary-fixed-variant": "#1f477b",
+                      "on-surface": "#191c1d",
+                      "on-background": "#191c1d",
+                      "primary": "#001e40",
+                      "tertiary": "#331700",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-highest": "#e1e3e4",
+                      "primary-container": "#003366",
+                      "tertiary-fixed": "#ffdcc3",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb77d",
+                      "inverse-primary": "#a7c8ff",
+                      "inverse-on-surface": "#f0f1f2",
+                      "background": "#f8f9fa",
+                      "on-tertiary-container": "#ea8000",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#6e3900",
+                      "outline-variant": "#c3c6d1",
+                      "on-secondary-fixed-variant": "#454747",
+                      "surface-container": "#edeeef",
+                      "surface-bright": "#f8f9fa",
+                      "surface-container-high": "#e7e8e9",
+                      "on-surface-variant": "#43474f",
+                      "surface-tint": "#3a5f94",
+                      "on-primary-container": "#799dd6",
+                      "primary-fixed-dim": "#a7c8ff",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "surface-variant": "#e1e3e4",
+                      "secondary-container": "#dfe0e0",
+                      "surface-dim": "#d9dadb",
+                      "secondary": "#5d5f5f",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#001b3c",
+                      "inverse-surface": "#2e3132",
+                      "primary-fixed": "#d5e3ff",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed": "#2f1500",
+                      "secondary-fixed": "#e2e2e2",
+                      "error-container": "#ffdad6",
+                      "outline": "#737780",
+                      "surface-container-low": "#f3f4f5",
+                      "tertiary-container": "#512900",
+                      "on-secondary-container": "#616363"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-lg": "48px",
+                      "unit": "8px",
+                      "stack-sm": "8px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "stack-xl": "80px",
+                      "container-max": "1280px",
+                      "stack-md": "24px"
+              },
+              "fontFamily": {
+                      "body-md": ["Plus Jakarta Sans"],
+                      "caption": ["Plus Jakarta Sans"],
+                      "headline-sm": ["Noto Serif"],
+                      "label-bold": ["Plus Jakarta Sans"],
+                      "display-lg": ["Noto Serif"],
+                      "display-lg-mobile": ["Noto Serif"],
+                      "headline-md": ["Noto Serif"],
+                      "body-lg": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-6 md:px-16 py-4 max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Travel and Tour</div>
+<div class="hidden md:flex items-center gap-8 font-body-md text-body-md font-medium">
+<a class="text-primary border-b-2 border-on-tertiary-container pb-1 transition-all duration-500 ease-in-out" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300" href="#">Tours</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors transition-all duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-bold transition-all duration-300 hover:opacity-90">Book Now</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- HERO SECTION -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0 transition-all duration-700 opacity-100 translate-y-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-10000 scale-105" data-alt="A cinematic, wide-angle shot of a jagged coastal mountain range meeting a deep blue ocean during golden hour. The sunlight reflects off the misty water, creating a dreamlike and aspirational atmosphere. The composition is balanced with vast negative space for text, embodying a premium and adventurous travel brand aesthetic with rich blues and warm orange tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJ9pTJtKv86MHedRL5icQteiJXYUpBw9Aq1HD3qDvrYMfo9MhPXKEbeoVCRhN02owI27YTrPG2C1Ip6mpmKIWtvYz7vUBS4xR1HC6y6xOyBHiH3t0GOXry_NWgHgi9Bc1LTvm66WTaO1TDtljN2JBErwNysDGr30tOyPWFl0AGFdmUwwtPgYr8fjJNhdwvjFMqpkMFQgbGKeYkwqBIlk26WagH88Je0lGXnVbJw7MO3JMSwiDr26_1yTd1RWdEBnoH6tlzexDbfMAl')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl mx-auto mt-16 transition-all duration-700 opacity-100 translate-y-0">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 drop-shadow-lg">
+                    Discover the World. <br>Create Stories That Last a Lifetime.
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-12 max-w-2xl mx-auto drop-shadow-md">
+                    Curated, stress-free travel planning for the modern adventurer.
+                </p>
+<!-- Search Bar -->
+<div class="bg-white/95 p-2 rounded-xl shadow-2xl flex flex-col md:flex-row gap-2 max-w-3xl mx-auto backdrop-blur-md">
+<div class="flex-1 px-4 py-3 flex items-center gap-3 border-r border-outline-variant/30">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<input class="w-full border-none focus:ring-0 bg-transparent text-primary font-body-md" placeholder="Destination" type="text">
+</div>
+<div class="flex-1 px-4 py-3 flex items-center gap-3 border-r border-outline-variant/30">
+<span class="material-symbols-outlined text-primary">explore</span>
+<select class="w-full border-none focus:ring-0 bg-transparent text-primary font-body-md appearance-none">
+<option>Tour Type</option>
+<option>Adventure</option>
+<option>Cultural</option>
+<option>Luxury</option>
+</select>
+</div>
+<div class="flex-1 px-4 py-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+<select class="w-full border-none focus:ring-0 bg-transparent text-primary font-body-md appearance-none">
+<option>Duration</option>
+<option>1-5 Days</option>
+<option>1-2 Weeks</option>
+<option>2+ Weeks</option>
+</select>
+</div>
+<button class="bg-on-tertiary-container text-white px-8 py-4 rounded-lg font-label-bold hover:bg-tertiary-container transition-all">
+                        Explore Our Tours
+                    </button>
+</div>
+</div>
+</section>
+<!-- FEATURED TOUR PACKAGES -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12 transition-all duration-700 opacity-100 translate-y-0">
+<div>
+<span class="text-on-tertiary-container font-label-bold uppercase tracking-widest block mb-2">Curated Journeys</span>
+<h2 class="font-headline-md text-headline-md text-primary">Featured Tour Packages</h2>
+</div>
+<p class="hidden md:block max-w-xs text-on-surface-variant font-body-md">Hand-selected itineraries designed to push your boundaries and soothe your soul.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter transition-all duration-700 opacity-100 translate-y-0">
+<!-- Card 1 -->
+<div class="group bg-white rounded-xl overflow-hidden shadow-soft transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-72 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A picturesque European cobblestone street lined with historic architecture and vibrant flowering balconies under a clear morning sky. The lighting is soft and natural, emphasizing textures of stone and wood. The scene is elegant and inviting, reflecting a premium cultural travel experience." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlCu4-sFFYfL6R-Ulx2JYgj5aNbTbVUgXRJgQ-Vcu_ppJ6jA2rvpRRHtdqRX7IRQcZ1LdW-qfEWaUH55aWn2rREQtMaqy2sPmTEQSNpIXJZc9CHb3pmZ6hhGeBgIWi747gzHd6KYxIm6weAvMFVmnQdO6pOk1CKqLmkYvRv1yaDLl8u7d4a2vAnE2RC83iulnDWWtWLhQ6hdVnYTLz8rWP7QLaeD8B1Pou6guN3PPR4mh_LDQEVbxQhn_gwC6j9xQw9jhihMsfOLIF')"></div>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-bold text-xs uppercase">Cultural</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">The Cultural Explorer</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">European Highlights — Immerse yourself in centuries of history and art.</p>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex flex-col">
+<span class="text-caption font-caption text-outline">From</span>
+<span class="text-primary font-bold text-xl">$1,499<span class="text-body-md font-normal text-on-surface-variant">/person</span></span>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-outline">Duration</span>
+<span class="text-primary font-bold text-xl">7 Days</span>
+</div>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-on-tertiary-container text-lg">check_circle</span> boutique hotels &amp; guided tours
+                            </li>
+<li class="flex items-center gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-on-tertiary-container text-lg">check_circle</span> museum passes &amp; breakfast
+                            </li>
+</ul>
+<div class="flex items-center justify-between">
+<span class="text-caption font-caption bg-surface-container px-3 py-1 rounded-full">History buffs, families</span>
+<button class="text-primary font-label-bold flex items-center gap-1 group/btn">
+                                View Deal <span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white rounded-xl overflow-hidden shadow-soft transition-all duration-500 hover:-translate-y-2 relative border-2 border-on-tertiary-container/10">
+<div class="absolute top-4 right-4 z-20 bg-on-tertiary-container text-white px-4 py-1 rounded-full font-label-bold text-xs uppercase shadow-lg">Top Rated</div>
+<div class="relative h-72 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A lush, verdant tropical rainforest with a hidden turquoise waterfall cascading into a clear pool. Sunlight filters through the dense canopy in visible rays. The atmosphere is vibrant, adventurous, and refreshing, capturing the essence of an ultimate adventure in nature." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7UalYLtdIXuMs_mYXBZ0XSQt4UMDceEocNs2oZIpXzGpW7Lp4Q_QI6wLHD9hHUu5hGawISggTkZuSoTtDl1pO9U04sfWBxwexN44nTk3WL6BKYesKKLj_-OHW-ow-qb4VoW7UC-cwkKLgFRIyoB2yISehVK6mvMCbqmQFzH1e7PqiU6suJmX3hYzDx6MOvS3CabeNx7OVnnpLpC0kxgtiZobI1Mr-N3fKcTJehIMG4k9QPeWpjBlo12cFai6cyNiu0naOpzmZtdnG')"></div>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-bold text-xs uppercase">Adventure</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">The Ultimate Adventure</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Tropical Escapes — Thrilling explorations in the heart of nature.</p>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex flex-col">
+<span class="text-caption font-caption text-outline">From</span>
+<span class="text-primary font-bold text-xl">$1,999<span class="text-body-md font-normal text-on-surface-variant">/person</span></span>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-outline">Duration</span>
+<span class="text-primary font-bold text-xl">10 Days</span>
+</div>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-on-tertiary-container text-lg">check_circle</span> eco-lodges &amp; adventure guides
+                            </li>
+<li class="flex items-center gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-on-tertiary-container text-lg">check_circle</span> 2 meals/day &amp; gear included
+                            </li>
+</ul>
+<div class="flex items-center justify-between">
+<span class="text-caption font-caption bg-surface-container px-3 py-1 rounded-full">Thrill-seekers, solo</span>
+<button class="text-primary font-label-bold flex items-center gap-1 group/btn">
+                                View Deal <span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white rounded-xl overflow-hidden shadow-soft transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-72 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An expansive African savannah at dusk, with an elegant, minimalist luxury safari lodge in the foreground. A herd of elephants is visible in the distance under a vast purple and orange sky. The scene conveys high-end exclusivity, serenity, and deep connection with the wild." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBxWRjm9yS-azqduOKkm837aLtIlojeeQkph3UAWDAOMyYBE-LyVV4ZG_AUKaza131JMVlxtGG5ITcvssSWnfFXHVhDRNeAvsVIPMFdg4sgZ5_58dh3ylZ2lh1Ce1HHNx4mnEIGqkVKnj6Tvu5N0oKXeDADRuIt032duePl1MTJyppjOiX0PS-wIfc7Iao5z0vkJhZuoKXW9QEcAg2lVHU_pgQYrLow1XRJCHh8TOwVELbSDirgglG5X7LGpx3jC0ZmYKrw4QxYSFih')"></div>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-bold text-xs uppercase">Luxury</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">The Luxury Getaway</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Premium Safaris — Unparalleled comfort in the wildest places.</p>
+<div class="flex items-center gap-4 mb-6">
+<div class="flex flex-col">
+<span class="text-caption font-caption text-outline">From</span>
+<span class="text-primary font-bold text-xl">$3,800<span class="text-body-md font-normal text-on-surface-variant">/person</span></span>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-outline">Duration</span>
+<span class="text-primary font-bold text-xl">5 Days</span>
+</div>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-on-tertiary-container text-lg">check_circle</span> 5-star all-inclusive &amp; chauffeur
+                            </li>
+<li class="flex items-center gap-2 text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-on-tertiary-container text-lg">check_circle</span> 24/7 concierge &amp; fine dining
+                            </li>
+</ul>
+<div class="flex items-center justify-between">
+<span class="text-caption font-caption bg-surface-container px-3 py-1 rounded-full">Honeymooners, premium</span>
+<button class="text-primary font-label-bold flex items-center gap-1 group/btn">
+                                View Deal <span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<p class="mt-12 text-center text-outline font-caption italic opacity-80">
+                *Prices subject to seasonal changes. Flight bookings separate. 20% deposit required.
+            </p>
+</section>
+<!-- WHY BOOK WITH US -->
+<section class="bg-primary text-on-primary py-stack-xl">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md mb-4">Why Book With Us</h2>
+<div class="w-20 h-1 bg-on-tertiary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="space-y-4">
+<div class="w-20 h-20 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container">hotel</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Handpicked Accommodations</h3>
+<p class="text-on-primary-container font-body-md">We personally vet every hotel, villa, and eco-lodge to ensure premium quality and local charm.</p>
+</div>
+<div class="space-y-4">
+<div class="w-20 h-20 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container">hiking</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Expert Local Guides</h3>
+<p class="text-on-primary-container font-body-md">Our guides aren't just experts; they're locals who share the hidden stories of their home.</p>
+</div>
+<div class="space-y-4">
+<div class="w-20 h-20 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">24/7 Travel Support</h3>
+<p class="text-on-primary-container font-body-md">Rest easy knowing our global team is always one message away, no matter the time zone.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- HOW IT WORKS -->
+<section class="py-stack-xl bg-white overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+<div class="text-center mb-20">
+<span class="text-on-tertiary-container font-label-bold uppercase tracking-widest block mb-2">Seamless Process</span>
+<h2 class="font-headline-md text-headline-md text-primary">Your Journey Begins in 3 Steps</h2>
+</div>
+<div class="relative">
+<!-- Connector Line (Desktop) -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-surface-container -translate-y-1/2 z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative z-10">
+<div class="bg-white p-8 text-center flex flex-col items-center">
+<div class="w-16 h-16 bg-on-tertiary-container text-white rounded-full flex items-center justify-center font-bold text-2xl mb-8 shadow-lg">1</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Choose Your Vibe</h3>
+<p class="text-on-surface-variant">Select from our curated collections or let us know your unique travel style.</p>
+</div>
+<div class="bg-white p-8 text-center flex flex-col items-center">
+<div class="w-16 h-16 bg-on-tertiary-container text-white rounded-full flex items-center justify-center font-bold text-2xl mb-8 shadow-lg">2</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Customize &amp; Book</h3>
+<p class="text-on-surface-variant">Work with our planners to tweak your itinerary and secure your spot with a 20% deposit.</p>
+</div>
+<div class="bg-white p-8 text-center flex flex-col items-center">
+<div class="w-16 h-16 bg-on-tertiary-container text-white rounded-full flex items-center justify-center font-bold text-2xl mb-8 shadow-lg">3</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Pack Your Bags</h3>
+<p class="text-on-surface-variant">Receive your comprehensive digital itinerary and head off for your adventure of a lifetime.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CUSTOMER STORIES -->
+<section class="py-stack-xl bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="flex-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Unforgettable Moments Shared by Our Travelers</h2>
+<div class="space-y-8">
+<div class="bg-white p-8 rounded-xl shadow-soft">
+<p class="font-body-lg text-primary italic mb-6">"The organization was absolutely flawless. From the moment we landed in Nairobi, everything was handled with such grace. Our guide, Samuel, was incredibly knowledgeable!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container"></div>
+<div>
+<div class="font-label-bold text-primary">Sarah &amp; James Miller</div>
+<div class="text-caption text-on-surface-variant">Luxury Safari, 2023</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-soft ml-0 md:ml-12">
+<p class="font-body-lg text-primary italic mb-6">"Horizon Wanderlust turned my dream of exploring the Amalfi Coast into a reality. The boutique hotels they picked were magical. Can't wait for my next trip!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container"></div>
+<div>
+<div class="font-label-bold text-primary">Elena Rodriguez</div>
+<div class="text-caption text-on-surface-variant">Cultural Explorer, 2024</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="w-full aspect-square rounded-full overflow-hidden border-8 border-white shadow-2xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="A candid, joyful portrait of a diverse group of travelers laughing and sharing a meal at a rustic outdoor table in a Mediterranean setting. The table is filled with fresh local food and wine. The lighting is warm and late-afternoon sun creates long shadows, emphasizing human connection and the joy of discovery." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-heKI7kdWtv5wIvMnruHj6DfG_U9ODHF5D7r2uMZMGizOfpfFlT0nER-TEtAPBDH8Q9NnpogThPo65lvGIIzxocGH8I4lR6eewDVgvepoBTi-CNenxLjXgfy7JikxOepiCzrbpKOU7E5MA1DiU_qiJ0o9wvloh0d01uztp3cNFQ2G1lQpUa0wqVcROt7z76Bbnn9Ivfe0hMOcL8RagFxo-90YPIh0ZMwOpQPT-ZdARiDLUXClYEJalRkZc1W5pgfZ5Ew9zn5i7hNC')"></div>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-on-tertiary-container p-8 rounded-full text-white shadow-xl hidden md:block">
+<div class="text-headline-md font-bold">500+</div>
+<div class="text-caption font-caption uppercase">Happy Travelers</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INQUIRY FORM -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="contact">
+<div class="bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row transition-all duration-700 opacity-100 translate-y-0">
+<div class="md:w-1/3 bg-primary p-12 text-on-primary">
+<h2 class="font-headline-md text-headline-md mb-6">Plan Your Custom Dream Trip</h2>
+<p class="text-on-primary-container mb-8">Not finding the perfect package? Tell us what you're looking for, and we'll build a custom itinerary just for you.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-tertiary-container">mail</span>
+<span class="">travel@horizonwanderlust.com</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-tertiary-container">call</span>
+<span class="">+1 (555) 890-2345</span>
+</div>
+</div>
+</div>
+<div class="flex-1 p-12">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-bold text-primary uppercase text-xs">Name</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="Your full name" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-primary uppercase text-xs">Email</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="email@address.com" type="email">
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-primary uppercase text-xs">Destination</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="Where do you want to go?" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label-bold text-primary uppercase text-xs">Budget</label>
+<select class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary">
+<option>$1,000 - $3,000</option>
+<option>$3,000 - $7,000</option>
+<option>$7,000+</option>
+</select>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="font-label-bold text-primary uppercase text-xs">Desired Dates</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="e.g. September 2024" type="text">
+</div>
+<div class="md:col-span-2">
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-label-bold hover:bg-primary/90 transition-all shadow-lg mt-4">
+                                Send Inquiry
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-surface-container-lowest text-on-primary dark:text-on-surface w-full mt-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md text-on-primary dark:text-primary mb-6">Travel and Tour</div>
+<p class="text-on-primary/70 mb-8 max-w-xs">Curating the finest journeys across the globe since 2012.</p>
+<div class="flex gap-4">
+<a class="hover:opacity-80 transition-opacity" href="#"><img alt="Instagram" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK5sS_FnhqR5a0ZNjFWux5YpFg06x0M0iLRJ5osfNz11xZKJ8e67JyxGYNjG3BdVFs7qhdW4EmpqTdUY6I_vyHbIOCDQX5Fqkl9mEsECsaTDOO_9mcMoDHAq1nhlS8YW9p_k5ShAfHj8DBE03iGh7-djG2xoFqdW8MfuWIBSHEIgENyTsVovB3UjQiX-xFhIE7KxmsdJjJqhqElDlLvbW93e2WtLIb-oANFPkR15AJWeAS18iqMyVTv3HvPmTEEDyHdDpvy7oU8YK2"></a>
+<a class="hover:opacity-80 transition-opacity" href="#"><img alt="YouTube" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNR0eYIMFGH42KJC5cfqc5cnNfOwZtsVmASWsWKOfEAea7XwAu38lzqVVaH5L6xUqROwPR6OpmjC2FSkrjt8WXTrzri2vPac8DPb0CiRNymOBiMRPI6L3HA6siRR9SGTNm0S7kbgYCIvJmLyvBVn9RsXddppxXcnkBb6nIIKVF1czKACqoaJWDARouJz8zkFb9Pf13NAMJIz1QjHxjDSO6Z3xsQZYOSA8PLgcAr40fT-V-6RWpb9glff35n4vl7dyJqYdB4pwwciDl"></a>
+<a class="hover:opacity-80 transition-opacity" href="#"><img alt="TikTok" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl4CuPXAFNMeyH6G-SwdZzZsCzlAs01urqTINEhiKT2FDALPZnAUMt5jGt5iEOD8jun_q0brpfYI9z98m8zNELiQx2wyYzTxdSwe_7_mFu09TVLb5Ql6qeobjt5-Oe3FJ9VM8indiH3Ae6kgCI7DjHINEwwWojztBGtVUErmnZsUqRO65jEZGwZcAZW_6sHn3rgwkewpSYW5vJPhOpjIJ5a9vHParHE37TOqwue4o4Mtu7yPNCcLLeYIaFOpSzKi_grwnfFrGufF6X"></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold uppercase mb-6 tracking-widest text-on-tertiary-container">Agency</h4>
+<address class="not-italic text-on-primary/70 space-y-2 font-body-md">
+                    123 Adventure Way<br>
+                    Suite 400<br>
+                    San Francisco, CA 94103
+                </address>
+</div>
+<div>
+<h4 class="font-label-bold uppercase mb-6 tracking-widest text-on-tertiary-container">Quick Links</h4>
+<ul class="space-y-4 font-body-md">
+<li class=""><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Terms of Service</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Support</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-bold uppercase mb-6 tracking-widest text-on-tertiary-container">Newsletter</h4>
+<p class="text-on-primary/70 mb-4 text-xs">Get travel inspiration directly in your inbox.</p>
+<div class="flex">
+<input class="bg-primary-container border-none text-white rounded-l-lg w-full" placeholder="Email" type="email">
+<button class="bg-on-tertiary-container px-4 rounded-r-lg">
+<span class="material-symbols-outlined text-white">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-on-primary/10 py-8 px-margin-desktop max-w-container-max mx-auto text-center text-on-primary/50 text-caption">© 2026 Travel and Tour. All rights reserved.</div>
+</footer>
+<script>
+        // Micro-interactions and subtle scroll reveal
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+    </script>
+<div class="fixed inset-0 bg-black/60 z-50 hidden flex items-center justify-center p-4 backdrop-blur-sm" id="booking-modal">
+<div class="bg-white rounded-2xl p-8 max-w-md w-full relative shadow-2xl">
+<button class="absolute top-4 right-4 text-outline hover:text-primary transition-colors" id="close-modal">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Book Your Next Adventure</h2>
+<form class="space-y-4" id="modal-booking-form">
+<div class="space-y-1">
+<label class="font-label-bold text-primary uppercase text-xs">Full Name</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="John Doe" required="" type="text">
+</div>
+<div class="space-y-1">
+<label class="font-label-bold text-primary uppercase text-xs">Email Address</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="john@example.com" required="" type="email">
+</div>
+<div class="space-y-1">
+<label class="font-label-bold text-primary uppercase text-xs">Destination</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="e.g. Amalfi Coast" required="" type="text">
+</div>
+<div class="space-y-1">
+<label class="font-label-bold text-primary uppercase text-xs">Preferred Date</label>
+<input class="w-full border-outline-variant rounded-lg focus:ring-primary focus:border-primary" placeholder="e.g. September 2024" required="" type="text">
+</div>
+<button class="w-full bg-on-tertiary-container text-white py-4 rounded-lg font-label-bold hover:bg-tertiary-container transition-all shadow-lg mt-4" type="submit">
+                Confirm Booking
+            </button>
+</form>
+</div>
+</div><script>
+    (function() {
+        const modal = document.getElementById('booking-modal');
+        const openBtn = document.querySelector('nav button.bg-primary');
+        const closeBtn = document.getElementById('close-modal');
+        const form = document.getElementById('modal-booking-form');
+
+        const toggleModal = (show) => {
+            if (show) {
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        };
+
+        openBtn.addEventListener('click', () => toggleModal(true));
+        closeBtn.addEventListener('click', () => toggleModal(false));
+        
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) toggleModal(false);
+        });
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Success! Your booking inquiry has been sent.');
+            form.reset();
+            toggleModal(false);
+        });
+    })();
+</script>
+
+</body></html>
